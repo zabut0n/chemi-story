@@ -1,0 +1,6 @@
+{
+  "name": "Chemi-Story 化学共通テスト演習",
+  "description": "高3化学共通テスト演習用プリント（全228問）を範囲指定・順番/ランダム出題でテンポよく解き、即座に正誤判定と解説を確認できる学習クイズアプリ",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
